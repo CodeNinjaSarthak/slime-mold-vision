@@ -1,0 +1,39 @@
+# generated data
+slime_cache/
+data/
+results/*.png
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# jupyter
+.ipynb_checkpoints/
+
+# pytorch / large binaries
+*.pt
+*.pth
+*.ckpt
+
+# macos
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# envs
+.venv/
+venv/
+env/
+.env

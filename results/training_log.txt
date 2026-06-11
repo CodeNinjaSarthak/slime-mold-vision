@@ -1,0 +1,156 @@
+======================================================================
+[1/4] Training: rgb  (3 channels)
+======================================================================
+Epoch  1/30 | train_loss=1.8072 train_acc=0.3149 | test_loss=1.6607 test_acc=0.3866 | time=33.5s | ETA=0:16:12
+Epoch  2/30 | train_loss=1.4424 train_acc=0.4665 | test_loss=1.5299 test_acc=0.4632 | time=29.5s | ETA=0:14:42
+Epoch  3/30 | train_loss=1.1996 train_acc=0.5658 | test_loss=1.2323 test_acc=0.5574 | time=29.6s | ETA=0:13:53
+Epoch  4/30 | train_loss=0.9985 train_acc=0.6421 | test_loss=1.1513 test_acc=0.5972 | time=29.8s | ETA=0:12:50
+Epoch  5/30 | train_loss=0.8779 train_acc=0.6869 | test_loss=1.0188 test_acc=0.6436 | time=29.9s | ETA=0:12:24
+Epoch  6/30 | train_loss=0.7860 train_acc=0.7217 | test_loss=1.2638 test_acc=0.5886 | time=28.9s | ETA=0:11:49
+Epoch  7/30 | train_loss=0.7133 train_acc=0.7505 | test_loss=0.7909 test_acc=0.7261 | time=29.4s | ETA=0:11:16
+Epoch  8/30 | train_loss=0.6545 train_acc=0.7710 | test_loss=0.8714 test_acc=0.7116 | time=29.1s | ETA=0:10:41
+Epoch  9/30 | train_loss=0.5939 train_acc=0.7935 | test_loss=0.8762 test_acc=0.7048 | time=30.0s | ETA=0:10:19
+Epoch 10/30 | train_loss=0.5630 train_acc=0.8039 | test_loss=0.8179 test_acc=0.7324 | time=30.2s | ETA=0:09:55
+Epoch 11/30 | train_loss=0.5297 train_acc=0.8168 | test_loss=0.8673 test_acc=0.7255 | time=30.4s | ETA=0:09:33
+Epoch 12/30 | train_loss=0.5024 train_acc=0.8255 | test_loss=0.7976 test_acc=0.7446 | time=29.6s | ETA=0:09:01
+Epoch 13/30 | train_loss=0.4699 train_acc=0.8375 | test_loss=0.5804 test_acc=0.8006 | time=29.6s | ETA=0:08:28
+Epoch 14/30 | train_loss=0.4466 train_acc=0.8470 | test_loss=0.5986 test_acc=0.8018 | time=30.0s | ETA=0:07:55
+Epoch 15/30 | train_loss=0.4199 train_acc=0.8545 | test_loss=0.5660 test_acc=0.8132 | time=29.4s | ETA=0:07:25
+Epoch 16/30 | train_loss=0.3967 train_acc=0.8640 | test_loss=0.5845 test_acc=0.8082 | time=29.8s | ETA=0:06:56
+Epoch 17/30 | train_loss=0.3739 train_acc=0.8706 | test_loss=0.5353 test_acc=0.8249 | time=30.0s | ETA=0:06:26
+Epoch 18/30 | train_loss=0.3571 train_acc=0.8768 | test_loss=0.5080 test_acc=0.8292 | time=29.8s | ETA=0:05:58
+Epoch 19/30 | train_loss=0.3347 train_acc=0.8840 | test_loss=0.4554 test_acc=0.8500 | time=30.2s | ETA=0:05:30
+Epoch 20/30 | train_loss=0.3195 train_acc=0.8893 | test_loss=0.4316 test_acc=0.8557 | time=30.6s | ETA=0:05:01
+Epoch 21/30 | train_loss=0.2954 train_acc=0.8985 | test_loss=0.3853 test_acc=0.8739 | time=30.8s | ETA=0:04:34
+Epoch 22/30 | train_loss=0.2709 train_acc=0.9070 | test_loss=0.3883 test_acc=0.8717 | time=30.1s | ETA=0:04:03
+Epoch 23/30 | train_loss=0.2526 train_acc=0.9119 | test_loss=0.3771 test_acc=0.8712 | time=30.4s | ETA=0:03:32
+Epoch 24/30 | train_loss=0.2324 train_acc=0.9194 | test_loss=0.3625 test_acc=0.8791 | time=31.2s | ETA=0:03:03
+Epoch 25/30 | train_loss=0.2136 train_acc=0.9273 | test_loss=0.3337 test_acc=0.8912 | time=32.6s | ETA=0:02:37
+Epoch 26/30 | train_loss=0.1951 train_acc=0.9333 | test_loss=0.3209 test_acc=0.8939 | time=31.9s | ETA=0:02:07
+Epoch 27/30 | train_loss=0.1852 train_acc=0.9372 | test_loss=0.3195 test_acc=0.8931 | time=30.0s | ETA=0:01:34
+Epoch 28/30 | train_loss=0.1772 train_acc=0.9398 | test_loss=0.3213 test_acc=0.8949 | time=29.7s | ETA=0:01:01
+Epoch 29/30 | train_loss=0.1658 train_acc=0.9443 | test_loss=0.3140 test_acc=0.8978 | time=30.8s | ETA=0:00:30
+Epoch 30/30 | train_loss=0.1638 train_acc=0.9460 | test_loss=0.3108 test_acc=0.8985 | time=30.3s | ETA=0:00:00
+  → Model finished in 0:15:07
+
+======================================================================
+[2/4] Training: dijkstra  (4 channels)
+    Elapsed so far: 0:15:07  |  Estimated remaining: 0:45:21
+======================================================================
+Epoch  1/30 | train_loss=1.7811 train_acc=0.3353 | test_loss=1.8953 test_acc=0.3197 | time=33.8s | ETA=0:16:19
+Epoch  2/30 | train_loss=1.3552 train_acc=0.5069 | test_loss=1.2855 test_acc=0.5434 | time=33.8s | ETA=0:15:45
+Epoch  3/30 | train_loss=1.1407 train_acc=0.5925 | test_loss=1.1095 test_acc=0.6098 | time=32.5s | ETA=0:15:00
+Epoch  4/30 | train_loss=0.9583 train_acc=0.6599 | test_loss=1.8702 test_acc=0.4528 | time=34.5s | ETA=0:14:33
+Epoch  5/30 | train_loss=0.8322 train_acc=0.7079 | test_loss=0.9801 test_acc=0.6603 | time=32.8s | ETA=0:13:52
+Epoch  6/30 | train_loss=0.7353 train_acc=0.7427 | test_loss=0.7785 test_acc=0.7256 | time=32.6s | ETA=0:13:19
+Epoch  7/30 | train_loss=0.6587 train_acc=0.7720 | test_loss=0.8749 test_acc=0.7050 | time=33.0s | ETA=0:12:34
+Epoch  8/30 | train_loss=0.6125 train_acc=0.7872 | test_loss=0.7216 test_acc=0.7495 | time=33.5s | ETA=0:12:06
+Epoch  9/30 | train_loss=0.5751 train_acc=0.8001 | test_loss=0.6233 test_acc=0.7803 | time=34.5s | ETA=0:11:46
+Epoch 10/30 | train_loss=0.5371 train_acc=0.8150 | test_loss=0.9676 test_acc=0.7024 | time=33.3s | ETA=0:11:14
+Epoch 11/30 | train_loss=0.5037 train_acc=0.8256 | test_loss=0.7230 test_acc=0.7506 | time=32.7s | ETA=0:10:36
+Epoch 12/30 | train_loss=0.4833 train_acc=0.8327 | test_loss=0.8080 test_acc=0.7472 | time=33.2s | ETA=0:09:55
+Epoch 13/30 | train_loss=0.4584 train_acc=0.8410 | test_loss=0.5900 test_acc=0.7950 | time=34.4s | ETA=0:09:28
+Epoch 14/30 | train_loss=0.4409 train_acc=0.8490 | test_loss=0.6940 test_acc=0.7731 | time=33.1s | ETA=0:08:57
+Epoch 15/30 | train_loss=0.4169 train_acc=0.8577 | test_loss=0.5813 test_acc=0.8073 | time=33.0s | ETA=0:08:22
+Epoch 16/30 | train_loss=0.4037 train_acc=0.8608 | test_loss=0.5115 test_acc=0.8240 | time=33.2s | ETA=0:07:43
+Epoch 17/30 | train_loss=0.3784 train_acc=0.8686 | test_loss=0.5350 test_acc=0.8266 | time=34.6s | ETA=0:07:16
+Epoch 18/30 | train_loss=0.3575 train_acc=0.8752 | test_loss=0.5343 test_acc=0.8271 | time=32.9s | ETA=0:06:42
+Epoch 19/30 | train_loss=0.3329 train_acc=0.8840 | test_loss=0.5375 test_acc=0.8215 | time=33.1s | ETA=0:06:08
+Epoch 20/30 | train_loss=0.3152 train_acc=0.8910 | test_loss=0.4106 test_acc=0.8591 | time=33.7s | ETA=0:05:32
+Epoch 21/30 | train_loss=0.2907 train_acc=0.9000 | test_loss=0.4398 test_acc=0.8511 | time=35.0s | ETA=0:05:05
+Epoch 22/30 | train_loss=0.2778 train_acc=0.9048 | test_loss=0.3938 test_acc=0.8617 | time=33.2s | ETA=0:04:31
+Epoch 23/30 | train_loss=0.2558 train_acc=0.9114 | test_loss=0.3838 test_acc=0.8703 | time=33.4s | ETA=0:03:57
+Epoch 24/30 | train_loss=0.2389 train_acc=0.9169 | test_loss=0.3612 test_acc=0.8806 | time=33.9s | ETA=0:03:21
+Epoch 25/30 | train_loss=0.2181 train_acc=0.9251 | test_loss=0.3487 test_acc=0.8819 | time=33.8s | ETA=0:02:48
+Epoch 26/30 | train_loss=0.2044 train_acc=0.9295 | test_loss=0.3473 test_acc=0.8829 | time=32.8s | ETA=0:02:14
+Epoch 27/30 | train_loss=0.1919 train_acc=0.9347 | test_loss=0.3213 test_acc=0.8933 | time=32.9s | ETA=0:01:39
+Epoch 28/30 | train_loss=0.1796 train_acc=0.9388 | test_loss=0.3066 test_acc=0.8980 | time=33.4s | ETA=0:01:06
+Epoch 29/30 | train_loss=0.1696 train_acc=0.9429 | test_loss=0.3067 test_acc=0.8987 | time=34.7s | ETA=0:00:33
+Epoch 30/30 | train_loss=0.1687 train_acc=0.9436 | test_loss=0.3046 test_acc=0.8995 | time=32.6s | ETA=0:00:00
+  → Model finished in 0:16:43
+
+======================================================================
+[3/4] Training: pde  (4 channels)
+    Elapsed so far: 0:31:51  |  Estimated remaining: 0:31:51
+======================================================================
+Epoch  1/30 | train_loss=1.8821 train_acc=0.2869 | test_loss=1.6435 test_acc=0.3799 | time=32.4s | ETA=0:15:38
+Epoch  2/30 | train_loss=1.5179 train_acc=0.4355 | test_loss=1.6869 test_acc=0.3920 | time=32.7s | ETA=0:15:10
+Epoch  3/30 | train_loss=1.3022 train_acc=0.5233 | test_loss=1.2099 test_acc=0.5619 | time=33.5s | ETA=0:14:47
+Epoch  4/30 | train_loss=1.1218 train_acc=0.5965 | test_loss=1.3259 test_acc=0.5267 | time=37.9s | ETA=0:15:02
+Epoch  5/30 | train_loss=0.9823 train_acc=0.6499 | test_loss=1.4324 test_acc=0.5250 | time=32.7s | ETA=0:14:28
+Epoch  6/30 | train_loss=0.8774 train_acc=0.6883 | test_loss=1.0322 test_acc=0.6418 | time=33.2s | ETA=0:13:51
+Epoch  7/30 | train_loss=0.7938 train_acc=0.7204 | test_loss=0.7438 test_acc=0.7418 | time=32.1s | ETA=0:12:31
+Epoch  8/30 | train_loss=0.7114 train_acc=0.7528 | test_loss=1.1837 test_acc=0.6082 | time=32.5s | ETA=0:11:57
+Epoch  9/30 | train_loss=0.6519 train_acc=0.7726 | test_loss=0.6401 test_acc=0.7765 | time=32.0s | ETA=0:11:16
+Epoch 10/30 | train_loss=0.5945 train_acc=0.7928 | test_loss=0.6708 test_acc=0.7704 | time=33.1s | ETA=0:10:50
+Epoch 11/30 | train_loss=0.5557 train_acc=0.8058 | test_loss=0.6697 test_acc=0.7746 | time=32.5s | ETA=0:10:18
+Epoch 12/30 | train_loss=0.5185 train_acc=0.8209 | test_loss=0.7082 test_acc=0.7593 | time=32.0s | ETA=0:09:45
+Epoch 13/30 | train_loss=0.4850 train_acc=0.8329 | test_loss=0.5748 test_acc=0.8041 | time=31.9s | ETA=0:09:06
+Epoch 14/30 | train_loss=0.4603 train_acc=0.8414 | test_loss=0.6080 test_acc=0.7935 | time=32.2s | ETA=0:08:32
+Epoch 15/30 | train_loss=0.4348 train_acc=0.8504 | test_loss=0.5990 test_acc=0.8010 | time=33.0s | ETA=0:08:05
+Epoch 16/30 | train_loss=0.4174 train_acc=0.8554 | test_loss=0.5372 test_acc=0.8167 | time=32.9s | ETA=0:07:37
+Epoch 17/30 | train_loss=0.3899 train_acc=0.8667 | test_loss=0.5344 test_acc=0.8230 | time=32.1s | ETA=0:07:04
+Epoch 18/30 | train_loss=0.3702 train_acc=0.8721 | test_loss=0.5510 test_acc=0.8162 | time=32.2s | ETA=0:06:28
+Epoch 19/30 | train_loss=0.3435 train_acc=0.8811 | test_loss=0.4715 test_acc=0.8455 | time=31.8s | ETA=0:05:52
+Epoch 20/30 | train_loss=0.3258 train_acc=0.8884 | test_loss=0.4590 test_acc=0.8482 | time=33.1s | ETA=0:05:23
+Epoch 21/30 | train_loss=0.3083 train_acc=0.8928 | test_loss=0.4145 test_acc=0.8601 | time=32.9s | ETA=0:04:53
+Epoch 22/30 | train_loss=0.2834 train_acc=0.9009 | test_loss=0.4351 test_acc=0.8575 | time=32.7s | ETA=0:04:23
+Epoch 23/30 | train_loss=0.2638 train_acc=0.9103 | test_loss=0.3838 test_acc=0.8740 | time=32.1s | ETA=0:03:48
+Epoch 24/30 | train_loss=0.2445 train_acc=0.9166 | test_loss=0.3563 test_acc=0.8787 | time=32.3s | ETA=0:03:14
+Epoch 25/30 | train_loss=0.2191 train_acc=0.9246 | test_loss=0.3427 test_acc=0.8845 | time=32.8s | ETA=0:02:41
+Epoch 26/30 | train_loss=0.2085 train_acc=0.9282 | test_loss=0.3253 test_acc=0.8916 | time=33.2s | ETA=0:02:11
+Epoch 27/30 | train_loss=0.1941 train_acc=0.9353 | test_loss=0.3192 test_acc=0.8942 | time=32.1s | ETA=0:01:38
+Epoch 28/30 | train_loss=0.1851 train_acc=0.9370 | test_loss=0.3099 test_acc=0.8967 | time=31.7s | ETA=0:01:04
+Epoch 29/30 | train_loss=0.1758 train_acc=0.9417 | test_loss=0.3071 test_acc=0.8977 | time=32.0s | ETA=0:00:31
+Epoch 30/30 | train_loss=0.1722 train_acc=0.9418 | test_loss=0.3057 test_acc=0.8981 | time=32.2s | ETA=0:00:00
+  → Model finished in 0:16:19
+
+======================================================================
+[4/4] Training: both  (5 channels)
+    Elapsed so far: 0:48:11  |  Estimated remaining: 0:16:03
+======================================================================
+Epoch  1/30 | train_loss=1.7679 train_acc=0.3335 | test_loss=1.6260 test_acc=0.4067 | time=34.5s | ETA=0:16:40
+Epoch  2/30 | train_loss=1.3911 train_acc=0.4871 | test_loss=1.7845 test_acc=0.4306 | time=33.7s | ETA=0:15:55
+Epoch  3/30 | train_loss=1.1645 train_acc=0.5791 | test_loss=1.5485 test_acc=0.4927 | time=33.3s | ETA=0:15:13
+Epoch  4/30 | train_loss=0.9822 train_acc=0.6480 | test_loss=1.5944 test_acc=0.5111 | time=35.1s | ETA=0:14:44
+Epoch  5/30 | train_loss=0.8547 train_acc=0.6974 | test_loss=0.8384 test_acc=0.6975 | time=33.2s | ETA=0:14:06
+Epoch  6/30 | train_loss=0.7323 train_acc=0.7437 | test_loss=0.7288 test_acc=0.7520 | time=33.5s | ETA=0:13:33
+Epoch  7/30 | train_loss=0.6616 train_acc=0.7706 | test_loss=0.7306 test_acc=0.7469 | time=34.8s | ETA=0:12:57
+Epoch  8/30 | train_loss=0.6029 train_acc=0.7909 | test_loss=0.7688 test_acc=0.7426 | time=34.0s | ETA=0:12:29
+Epoch  9/30 | train_loss=0.5586 train_acc=0.8067 | test_loss=0.6820 test_acc=0.7705 | time=33.3s | ETA=0:11:54
+Epoch 10/30 | train_loss=0.5327 train_acc=0.8162 | test_loss=0.7169 test_acc=0.7532 | time=34.2s | ETA=0:11:16
+Epoch 11/30 | train_loss=0.5109 train_acc=0.8239 | test_loss=0.6345 test_acc=0.7835 | time=35.1s | ETA=0:10:49
+Epoch 12/30 | train_loss=0.4793 train_acc=0.8358 | test_loss=0.6255 test_acc=0.7892 | time=33.1s | ETA=0:10:14
+Epoch 13/30 | train_loss=0.4521 train_acc=0.8427 | test_loss=0.6978 test_acc=0.7621 | time=33.3s | ETA=0:09:35
+Epoch 14/30 | train_loss=0.4334 train_acc=0.8505 | test_loss=0.7883 test_acc=0.7436 | time=35.0s | ETA=0:09:01
+Epoch 15/30 | train_loss=0.4149 train_acc=0.8572 | test_loss=0.5561 test_acc=0.8140 | time=33.6s | ETA=0:08:29
+Epoch 16/30 | train_loss=0.3936 train_acc=0.8648 | test_loss=0.5490 test_acc=0.8140 | time=33.2s | ETA=0:07:54
+Epoch 17/30 | train_loss=0.3704 train_acc=0.8718 | test_loss=0.5306 test_acc=0.8178 | time=34.6s | ETA=0:07:19
+Epoch 18/30 | train_loss=0.3478 train_acc=0.8803 | test_loss=0.5618 test_acc=0.8138 | time=34.1s | ETA=0:06:47
+Epoch 19/30 | train_loss=0.3328 train_acc=0.8845 | test_loss=0.4631 test_acc=0.8448 | time=33.6s | ETA=0:06:14
+Epoch 20/30 | train_loss=0.3076 train_acc=0.8938 | test_loss=0.5543 test_acc=0.8289 | time=33.8s | ETA=0:05:38
+Epoch 21/30 | train_loss=0.2932 train_acc=0.8977 | test_loss=0.4093 test_acc=0.8652 | time=34.9s | ETA=0:05:06
+Epoch 22/30 | train_loss=0.2714 train_acc=0.9053 | test_loss=0.4434 test_acc=0.8569 | time=33.4s | ETA=0:04:32
+Epoch 23/30 | train_loss=0.2527 train_acc=0.9122 | test_loss=0.3629 test_acc=0.8766 | time=33.7s | ETA=0:03:58
+Epoch 24/30 | train_loss=0.2325 train_acc=0.9205 | test_loss=0.3684 test_acc=0.8800 | time=35.3s | ETA=0:03:24
+Epoch 25/30 | train_loss=0.2144 train_acc=0.9262 | test_loss=0.3358 test_acc=0.8868 | time=33.4s | ETA=0:02:50
+Epoch 26/30 | train_loss=0.1967 train_acc=0.9330 | test_loss=0.3236 test_acc=0.8926 | time=33.7s | ETA=0:02:16
+Epoch 27/30 | train_loss=0.1858 train_acc=0.9377 | test_loss=0.3116 test_acc=0.8961 | time=35.5s | ETA=0:01:42
+Epoch 28/30 | train_loss=0.1738 train_acc=0.9408 | test_loss=0.3123 test_acc=0.8958 | time=33.0s | ETA=0:01:08
+Epoch 29/30 | train_loss=0.1690 train_acc=0.9436 | test_loss=0.3064 test_acc=0.8996 | time=33.3s | ETA=0:00:33
+Epoch 30/30 | train_loss=0.1656 train_acc=0.9441 | test_loss=0.3054 test_acc=0.8997 | time=33.4s | ETA=0:00:00
+  → Model finished in 0:16:58
+
+======================================================================
+ALL TRAINING DONE in 1:05:10
+======================================================================
+  rgb       : 0:15:07
+  dijkstra  : 0:16:44
+  pde       : 0:16:20
+  both      : 0:16:58
+
+=== Final Results ===
+RGB baseline                   | best: 0.8985 | final: 0.8985 | Δ: +0.00%
+RGB + Dijkstra slime           | best: 0.8995 | final: 0.8995 | Δ: +0.10%
+RGB + Tero PDE slime           | best: 0.8981 | final: 0.8981 | Δ: -0.04%
+RGB + Dijkstra + PDE           | best: 0.8997 | final: 0.8997 | Δ: +0.12%
