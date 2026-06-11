@@ -1,7 +1,6 @@
 # generated data
 slime_cache/
 data/
-results/*.png
 
 # python
 __pycache__/
