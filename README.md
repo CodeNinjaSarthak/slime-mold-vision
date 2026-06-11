@@ -202,14 +202,10 @@ Or open `notebooks/slime_mold_vision.ipynb` for the narrated version with inline
 
 ## References
 
-<sub>
-
-1. **A. Tero et al.** *Rules for Biologically Inspired Adaptive Network Design.* Science 327(5964):439–442, 2010. [[DOI]](https://doi.org/10.1126/science.1177894)
-2. **T. Nakagaki, H. Yamada, Á. Tóth.** *Maze-solving by an amoeboid organism.* Nature 407:470, 2000. [[DOI]](https://doi.org/10.1038/35035159)
-3. **X. Hou, L. Zhang.** *Saliency Detection: A Spectral Residual Approach.* CVPR, 2007. [[PDF]](http://www.klab.caltech.edu/~xhou/papers/cvpr07.pdf)
-4. **K. He et al.** *Deep Residual Learning for Image Recognition.* CVPR, 2016. [[arXiv]](https://arxiv.org/abs/1512.03385)
-
-</sub>
+1. A. Tero et al. "Rules for Biologically Inspired Adaptive Network Design." *Science* 327(5964):439–442, 2010. [[DOI]](https://doi.org/10.1126/science.1177894)
+2. T. Nakagaki, H. Yamada, Á. Tóth. "Maze-solving by an amoeboid organism." *Nature* 407:470, 2000. [[DOI]](https://doi.org/10.1038/35035159)
+3. X. Hou, L. Zhang. "Saliency Detection: A Spectral Residual Approach." *CVPR*, 2007. [[PDF]](http://www.klab.caltech.edu/~xhou/papers/cvpr07.pdf)
+4. K. He et al. "Deep Residual Learning for Image Recognition." *CVPR*, 2016. [[arXiv]](https://arxiv.org/abs/1512.03385)
 
 <br/>
 
